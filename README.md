@@ -1,5 +1,7 @@
 ## INFO
 
+[Arquivo visual e proveniência histórica](docs/arquivo-visual.md)
+
 Low Orbit Ion Cannon (**LOIC**) is an open source network stress tool, written in C#.
 LOIC is based on Praetox's LOIC project at https://sourceforge.net/projects/loic/ .
 
