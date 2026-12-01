@@ -1,5 +1,7 @@
 # Guia de LOIC
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Proveniência do fork.
 
 Nota histórica sobre a origem e a autoria.
